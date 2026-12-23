@@ -4,6 +4,7 @@ AI tools and libraries on Python: a quick read before you start your shift. Each
 
 ## Digests
 
+- [2026-12-23](digests/2026-12-23.md)
 - [2026-12-22](digests/2026-12-22.md)
 - [2026-12-21](digests/2026-12-21.md)
 - [2026-12-20](digests/2026-12-20.md)
@@ -33,4 +34,3 @@ AI tools and libraries on Python: a quick read before you start your shift. Each
 - [2026-11-26](digests/2026-11-26.md)
 - [2026-11-25](digests/2026-11-25.md)
 - [2026-11-24](digests/2026-11-24.md)
-- [2026-11-23](digests/2026-11-23.md)
